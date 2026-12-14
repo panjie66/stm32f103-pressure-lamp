@@ -1,0 +1,19 @@
+# Keil build outputs
+MDK/Objects/
+MDK/Listings/
+*.uvguix.*
+*.uvoptx
+*.bak
+*.dep
+*.lnp
+*.sct
+*.build_log.htm
+*.htm
+
+# local test/temp
+_tmp/
+_publish/
+
+# OS
+Thumbs.db
+desktop.ini
